@@ -1,0 +1,14 @@
+E:\TcpEchoProject\TcpClient\TcpClient\bin\Debug\net8.0\TcpClient.exe
+E:\TcpEchoProject\TcpClient\TcpClient\bin\Debug\net8.0\TcpClient.deps.json
+E:\TcpEchoProject\TcpClient\TcpClient\bin\Debug\net8.0\TcpClient.runtimeconfig.json
+E:\TcpEchoProject\TcpClient\TcpClient\bin\Debug\net8.0\TcpClient.dll
+E:\TcpEchoProject\TcpClient\TcpClient\bin\Debug\net8.0\TcpClient.pdb
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.GeneratedMSBuildEditorConfig.editorconfig
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.AssemblyInfoInputs.cache
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.AssemblyInfo.cs
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.csproj.CoreCompileInputs.cache
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.dll
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\refint\TcpClient.dll
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.pdb
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\TcpClient.genruntimeconfig.cache
+E:\TcpEchoProject\TcpClient\TcpClient\obj\Debug\net8.0\ref\TcpClient.dll
